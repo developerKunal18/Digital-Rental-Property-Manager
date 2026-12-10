@@ -1,0 +1,28 @@
+1. Features
+Add and manage rental properties.
+Register tenants and assign properties.
+Record monthly rent payments.
+Track paid and pending rent.
+Store lease start and end dates.
+Search tenants and properties.
+View tenant-wise payment history.
+Generate monthly rent reports.
+Export payment records to CSV.
+
+2. Folder Structure
+Digital_Rental_Property_Manager/
+│
+├── main.py
+├── property_manager.py
+├── storage.py
+├── validators.py
+│
+├── data/
+│   └── .gitkeep
+│
+├── exports/
+│   └── .gitkeep
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
